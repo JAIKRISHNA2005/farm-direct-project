@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="api-gateway" />
+        <module name="payment-service" />
+        <module name="Config-Server" />
+        <module name="eureka-server" />
+        <module name="ai-service" />
+      </profile>
+      <profile name="Annotation profile for Order-Service" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar" />
+        </processorPath>
+        <module name="Farmer-Service" />
+        <module name="Order-Service" />
+        <module name="Farmer-Goods-Service" />
+        <module name="Auth-service" />
+        <module name="Buyer-Service" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="Auth-service" options="-parameters" />
+      <module name="Buyer-Service" options="-parameters" />
+      <module name="Config-Server" options="-parameters" />
+      <module name="Farmer-Goods-Service" options="-parameters" />
+      <module name="Farmer-Service" options="-parameters" />
+      <module name="Order-Service" options="-parameters" />
+      <module name="ai-service" options="-parameters" />
+      <module name="api-gateway" options="-parameters" />
+      <module name="eureka-server" options="-parameters" />
+      <module name="payment-service" options="-parameters" />
+    </option>
+  </component>
+</project>

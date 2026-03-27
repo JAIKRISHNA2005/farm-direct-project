@@ -1,0 +1,14 @@
+#server:
+#  port: 8761
+
+spring:
+  application:
+    name: eureka-server
+  config:
+    import: optional:configserver:http://localhost:8888
+
+
+eureka:
+  client:
+    register-with-eureka: false
+    fetch-registry: false
